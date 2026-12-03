@@ -4,3 +4,5 @@ Disallow:
 
 User-agent: *
 Disallow: /yasser_aitalla/
+
+# Despliegue automatico en Vercel
